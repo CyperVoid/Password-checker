@@ -1,4 +1,4 @@
-# Password Strength Evaluation Report
+# Password Strength Evaluation
 ---
 ## 1. Objective
 
