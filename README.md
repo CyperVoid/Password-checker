@@ -16,7 +16,7 @@ Multiple passwords were generated to represent different security levels:
 * **Strong passwords:** Long, random, highly varied passphrases with symbols.
 
 ### 2.2 Tools Used
-The passwords were tested on reputable online password strength checkers such as: PasswordMeter, Bitwarden Password Strength Tester, PasswordMonster, Security.org Password Strength Checker.
+The passwords were tested on reputable online password strength checkers such as: Password Strength Checker.
 
 Each tool evaluated: Length, Character variety, Use of dictionary words, Predictability, Estimated crack time, Overall security rating.
 
